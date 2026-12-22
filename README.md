@@ -1,5 +1,11 @@
 # 求职 Skill 合集
 
+> 这里的 Skill 已经收进总仓库 **[Jun-Rex/rex-skills](https://github.com/Jun-Rex/rex-skills)**，以后在那边更新。一条命令就能装（要有 [Node.js](https://nodejs.org/) 22.20 以上）：
+>
+> ```bash
+> npx skills add Jun-Rex/rex-skills -g --skill boss-greeting
+> ```
+
 Rex 给学员用的求职小工具，每个 Skill 是一个文件夹，里面一份 `SKILL.md`。
 
 | Skill | 用来干什么 |
